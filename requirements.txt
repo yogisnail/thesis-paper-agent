@@ -1,0 +1,24 @@
+# Thesis Paper Scraping Agent - Dependencies
+# Python 3.10+
+
+# PubMed/Entrez API
+biopython>=1.81
+
+# Google Scholar scraping
+scholarly>=1.7.0
+
+# Sentence embeddings and similarity
+sentence-transformers>=2.2.0
+
+# Data handling
+pandas>=2.0.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# Optional: for serpapi (Google Scholar alternative - requires API key)
+# serpapi>=0.1.0
+
+#reportlab>=4.0.0
+
+
